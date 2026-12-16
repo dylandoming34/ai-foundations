@@ -32,6 +32,7 @@ No match:
 
 More than one match:
 - Returns every matching record, with city and zip, so the person can choose. It does not pick one.
+- If a city or zip is given and none of the matching records have it, returns exactly: No parcel found for that address.
 
 ## What it does not do
 
